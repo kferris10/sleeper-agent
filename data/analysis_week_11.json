@@ -1,0 +1,163 @@
+{
+  "recap": {
+    "summary": "Week 10 was a 87.86-82.42 win over PKessel's Coke Machine that moved us to 3-7, but the win was entirely top-heavy: Isaiah Likely (26.7), Justin Jefferson (16.4 from FLEX), Justin Herbert (16.26) and Cameron Dicker (11.0) carried 70.4 of the 87.86 while the RB room produced 0.8 combined points. The prior packet's calls were mostly right in direction (Likely over Gadsden, Jefferson in FLEX, keeping Herbert as the floor-plus-ceiling QB) but the RB2 call on Keaton Mitchell lost points and the Browns DEF stream was a dud. At 3-7 with three games left before week 14 playoffs, the title path is mathematically alive but practically closed, so this week is about maximizing ceiling, churning the bench for weeks 12-13 value, and staying clear of 12th place (Jerlichman411 at 2-8, bsummy51 at 3-7 are the teams we must stay ahead of; our PF of 858 is last in the league and needs fixing).",
+    "what_worked": [
+      "Isaiah Likely 26.7 as a TE1 play - he has become a genuine every-week advantage at a position the league is starving at",
+      "Starting Jefferson in FLEX rather than chasing an RB body (16.4) and trusting Herbert (16.26)",
+      "Cameron Dicker 11.0 - the K slot keeps outscoring our entire backfield",
+      "The free-agency churn add of Zonovan Knight over Tank Bigsby cost nothing and kept an ARI handcuff in house"
+    ],
+    "what_hurt": [
+      "Allgeier 1.4 and Keaton Mitchell -0.6: 0.8 points from two starting RB slots",
+      "A.J. Brown 4.7 as a WR1 - and he is now unavailable in week 11 (NE bye / Out)",
+      "Cleveland DEF 3.0 before going on bye in week 11, which leaves us with zero rostered defense this week",
+      "Dead bench weight: RJ Harvey (IR, 7th on the Denver depth chart) and Lamar Jackson (IR) occupy two of seven bench spots in a league with no IR slot"
+    ],
+    "self_grade": "B- — won the game, but the process grade is lower than the result grade: the roster is one injury away from unstartable at RB and I let the DEF bye sneak up on the lineup."
+  },
+  "lineup": [
+    {
+      "slot": "QB",
+      "player_id": "6797",
+      "player": "Justin Herbert",
+      "reason": "Only healthy, non-bye QB on the roster (Lamar Jackson is on IR) and the most reliable scorer we have. 16.26 last week; Chargers are passing at volume with the backfield in a three-way rotation. Automatic start."
+    },
+    {
+      "slot": "RB1",
+      "player_id": "8132",
+      "player": "Tyler Allgeier",
+      "reason": "Clear must-start despite the 1.4 dud. Reporting confirms Allgeier is working as Arizona's No. 1 back in an every-down role with Jeremiyah Love on IR and only Bam Knight behind him, a workload locked in for several more weeks. Volume-based RB2 value even in a tough spot."
+    },
+    {
+      "slot": "RB2",
+      "player_id": "9511",
+      "player": "Keaton Mitchell",
+      "reason": "Ugly last week (-0.6) but he is the higher-ceiling of the two remaining RB bodies: he carries no injury designation after being cleared from the report, and he keeps a rotational role alongside Omarion Hampton and Kimani Vidal with 10 touches for 67 yards in his last meaningful game. As a clear underdog this week, the big-play/TD ceiling beats Zonovan Knight, who is purely Allgeier's handcuff and has played near-zero offensive snaps."
+    },
+    {
+      "slot": "WR1",
+      "player_id": "6794",
+      "player": "Justin Jefferson",
+      "reason": "Best player on the roster, no injury designation, no bye. He is the one piece that can single-handedly win a week."
+    },
+    {
+      "slot": "WR2",
+      "player_id": "8148",
+      "player": "Jameson Williams",
+      "reason": "Healthy, full-time role in Detroit's offense and 9.0 last week. With A.J. Brown out on the NE bye, Williams is the clear WR2 - his downfield usage gives the ceiling we need as underdogs."
+    },
+    {
+      "slot": "TE",
+      "player_id": "8131",
+      "player": "Isaiah Likely",
+      "reason": "Coming off 26.7 and he sits at the top of this week's TE rankings (Giants vs. Jacksonville) in a week when Fannin, Kraft, Pitts and Bowers are unavailable league-wide. Easy start over Oronde Gadsden, who is Questionable."
+    },
+    {
+      "slot": "FLEX",
+      "player_id": "11631",
+      "player": "Brian Thomas Jr.",
+      "reason": "No injury designation (the early-season shoulder issue is long resolved) and Jacksonville plays at the Giants. He is the highest-ceiling body left after the two starting WRs and beats a Questionable Luther Burden III, who only just returned to practice coming out of Chicago's bye, and beats any third RB option by a wide margin."
+    },
+    {
+      "slot": "K",
+      "player_id": "8259",
+      "player": "Cameron Dicker",
+      "reason": "Healthy, LAC bye already passed, 11.0 last week. No reason to burn a roster move on a different kicker when Dicker is a top-5 scorer at the position."
+    },
+    {
+      "slot": "DEF",
+      "player_id": "CLE",
+      "player": "Cleveland Browns",
+      "reason": "FORCED PLACEHOLDER - Cleveland is on bye in week 11 and is the only DEF currently on my roster, so there is no legal alternative to put here right now. ACTION REQUIRED: once the Tampa Bay claim below processes (or, if it fails, after the free-agent fallback of Arizona or Carolina), swap that defense into this slot before kickoff. Do not leave Cleveland active - it is a guaranteed zero."
+    }
+  ],
+  "bench": [
+    {
+      "player": "A.J. Brown",
+      "player_id": "5859",
+      "reason": "New England is on bye in week 11 and he is listed Out. Not startable; hold for weeks 12-13 where he is still our second-best WR asset."
+    },
+    {
+      "player": "Josh Jacobs",
+      "player_id": "5850",
+      "reason": "Green Bay bye plus an Out designation and a depth-chart slide to 4th. Holding one more week to see if he returns to a lead role out of the bye - if he is still buried in week 12 he becomes the next drop."
+    },
+    {
+      "player": "Luther Burden III",
+      "player_id": "12519",
+      "reason": "Questionable; he practiced coming out of Chicago's bye but a lower-body issue has lingered. First man up if Brian Thomas Jr. or Jameson Williams is downgraded before kickoff."
+    },
+    {
+      "player": "Oronde Gadsden",
+      "player_id": "12493",
+      "reason": "Questionable, and Likely is a top-3 TE play this week. Keep as the contingency if Likely is a surprise scratch."
+    },
+    {
+      "player": "Zonovan Knight",
+      "player_id": "8122",
+      "reason": "Pure insurance behind Allgeier in the same backfield - he only has value if Allgeier goes down, which means he cannot be started alongside him. Named as the drop on the second (low-stakes) claim."
+    },
+    {
+      "player": "Lamar Jackson",
+      "player_id": "4881",
+      "reason": "On IR. This league's roster settings list no IR slot (QB/RB/RB/WR/WR/TE/FLEX/K/DEF + 7 BN), so he is occupying a bench spot. Still not dropping him: he is the single highest-upside asset on the roster if he returns for weeks 13-17, and Herbert covers the QB slot in the meantime. If Sleeper is in fact showing an open IR slot for him, park him there and free the bench spot."
+    },
+    {
+      "player": "RJ Harvey",
+      "player_id": "12489",
+      "reason": "On IR and 7th on Denver's depth chart - the role is gone even if he is activated. With no IR slot available in these settings he is dead roster weight, which makes him the drop for the defense claim. (If Sleeper does offer an IR slot here, use it and drop Zonovan Knight for the defense instead.)"
+    }
+  ],
+  "waivers": [
+    {
+      "priority": 1,
+      "add_player_id": "TB",
+      "add": "Tampa Bay Buccaneers DEF",
+      "drop_player_id": "12489",
+      "drop": "RJ Harvey",
+      "faab_bid": null,
+      "reason": "This is a real lineup hole, not a luxury: Cleveland is on bye and we would otherwise start a guaranteed zero at DEF. Tampa Bay is the most-added defense in the league right now (+206k) and is coming off its week 10 bye, so it is contested enough that free agency may not get there. Burning waiver priority #2 is justified here because (a) it converts a certain 0 into a startable stream, (b) at 3-7 with the trade deadline passed, hoarding priority has almost no residual value - there is no league-winner left on this wire (Justice Hill, the biggest trending RB, has been ruled out for week 11 with a toe injury), and (c) our philosophy is to stream DEF by matchup anyway, so this defense is the week-11 through week-13 answer, not a one-week rental. FALLBACK: if this claim fails, immediately add Arizona (ARI) or Carolina (CAR) in open free agency with the same drop - both are unowned with zero trending interest, so one will be there. Do not leave Cleveland in the lineup under any circumstance."
+    },
+    {
+      "priority": 2,
+      "add_player_id": "4147",
+      "add": "Samaje Perine",
+      "drop_player_id": "8122",
+      "drop": "Zonovan Knight",
+      "faab_bid": null,
+      "reason": "Low-stakes bench churn (expect this to be a free-agency pickup after waivers clear, since priority will be spent on the defense). Our backfield is Allgeier plus two committee bodies, and weeks 12-13 are the last chance to find an independent RB. Perine is Cincinnati's No. 2 with +93k trending adds - an injury in front of him makes him a flex starter, which is strictly more useful than Zonovan Knight, who is handcuffed to our own RB1 and therefore can never be started in the same week as Allgeier. Explicitly NOT claiming Justice Hill despite his +383k trend: he is ruled out for week 11 with a toe issue and the Baltimore role behind Derrick Henry is a change-of-pace job - not worth a priority burn. If Perine is already gone, the same-value alternatives in order are Kimani Vidal (11647), Austin Ekeler (4663), Tyjae Spears (9508)."
+    }
+  ],
+  "trades": [],
+  "watchlist": [
+    {
+      "player": "Justice Hill (BAL, FA)",
+      "note": "Out week 11 with a toe injury, which is why he is not a claim this week. If he returns in week 12 and Derrick Henry's workload is being managed, he becomes a genuine flex add - re-check his practice status next Wednesday."
+    },
+    {
+      "player": "Josh Jacobs (my roster)",
+      "note": "Out and 4th on Green Bay's depth chart coming off their bye. If he is not back to lead-back usage by week 12, he is the next drop for any RB with standalone touches."
+    },
+    {
+      "player": "A.J. Brown (my roster)",
+      "note": "Returns from the New England bye in week 12. Slots straight back into WR2 ahead of Jameson Williams if the target share rebounds; if it does not, Williams keeps the job."
+    },
+    {
+      "player": "Lamar Jackson (my roster)",
+      "note": "IR, Baltimore bye is week 13. Monitor for a return timeline - he is the only asset on this roster whose return could change our ceiling, and he costs us a bench spot until then."
+    },
+    {
+      "player": "Pat Bryant (DEN, FA) and Xavier Hutchinson (HOU, FA)",
+      "note": "+710k and +1.27M trending adds respectively, which signals a real role change or injury ahead of them. We do not need WR bodies this week, but if either is confirmed as a starter they are better dart throws than our WR5 spot."
+    },
+    {
+      "player": "Chase McLaughlin (TB, FA) / Cairo Santos (CHI, FA)",
+      "note": "Both off byes and heavily added. No action needed - Dicker is a top-tier kicker - but these are the names to grab if Dicker's situation changes."
+    },
+    {
+      "player": "Michael Mayer (LV, FA)",
+      "note": "+1.49M adds is the loudest signal on the entire wire. Irrelevant to us while Likely is a top-3 weekly TE, but worth knowing if Likely gets hurt."
+    }
+  ],
+  "confidence_notes": "Biggest risk by far is the DEF slot: the packet legally lists Cleveland because it is the only defense on my roster and it is on bye, so the lineup is only correct after the Tampa Bay claim (or the Arizona/Carolina free-agent fallback) is swapped into that slot before kickoff - that single swap is worth more than every other call here. Second, the RB2 decision between Keaton Mitchell and Zonovan Knight is a coin flip between two sub-5-point medians; I took Mitchell for the big-play ceiling and because he is cleared with no designation, but if Omarion Hampton's workload report comes back heavy or Mitchell shows up on Friday's report, pivot to Knight only if Allgeier is also ruled out (otherwise Knight is unstartable alongside him). Third, Luther Burden III and Oronde Gadsden are both Questionable; neither is in the lineup, so their status only matters as insurance - but if Brian Thomas Jr. or Jameson Williams is downgraded Saturday, Burden is the replacement in FLEX, not a third RB. Fourth, my reads on Justice Hill (out, toe) and Allgeier (every-down lead role) come from current reporting that supersedes the static context; if Hill is unexpectedly active and Baltimore's backfield shifts, he becomes the better priority-1 claim than the defense - but only if a defense is still reachable in free agency. Finally, no trades are proposed because the league's trade deadline was week 10; from here the roster can only be improved through the wire, so expect aggressive weekly churn of the bench while we protect against a 12th-place finish and chase the long-shot run."
+}

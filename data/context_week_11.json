@@ -1,0 +1,3513 @@
+{
+  "season": "2026",
+  "completed_week": 10,
+  "upcoming_week": 11,
+  "league": {
+    "name": "Chace's 41st League",
+    "season": "2026",
+    "scoring_settings": {
+      "sack": 1.0,
+      "fgm_40_49": 4.0,
+      "pass_int": -2.0,
+      "pts_allow_0": 10.0,
+      "pass_2pt": 2.0,
+      "rec_td": 6.0,
+      "fgm_30_39": 3.0,
+      "fgm_50_59": 5.0,
+      "rush_td": 6.0,
+      "rec_2pt": 2.0,
+      "fgmiss": -1.0,
+      "ff": 1.0,
+      "rec": 1.0,
+      "pts_allow_14_20": 1.0,
+      "def_2pt": 2.0,
+      "fgm_0_19": 3.0,
+      "int": 2.0,
+      "def_st_fum_rec": 1.0,
+      "fum_lost": -2.0,
+      "pts_allow_1_6": 7.0,
+      "fgm_60p": 6.0,
+      "fgmiss_20_29": -1.0,
+      "fgm_20_29": 3.0,
+      "xpm": 1.0,
+      "fgmiss_0_19": -1.0,
+      "rush_2pt": 2.0,
+      "fum_rec": 2.0,
+      "def_st_td": 6.0,
+      "def_td": 6.0,
+      "safe": 2.0,
+      "pass_yd": 0.04,
+      "blk_kick": 2.0,
+      "pass_td": 4.0,
+      "rush_yd": 0.1,
+      "fum": -1.0,
+      "pts_allow_28_34": -1.0,
+      "pts_allow_35p": -4.0,
+      "fum_rec_td": 6.0,
+      "rec_yd": 0.1,
+      "def_st_ff": 1.0,
+      "pts_allow_7_13": 4.0
+    },
+    "roster_positions": [
+      "QB",
+      "RB",
+      "RB",
+      "WR",
+      "WR",
+      "TE",
+      "FLEX",
+      "K",
+      "DEF",
+      "BN",
+      "BN",
+      "BN",
+      "BN",
+      "BN",
+      "BN",
+      "BN"
+    ],
+    "waiver_type": "priority",
+    "waiver_budget": 100,
+    "trade_deadline_week": 10,
+    "playoff_week_start": 14,
+    "num_teams": 12
+  },
+  "my_team": {
+    "roster_id": 12,
+    "record": "3-7",
+    "points_for": 858.34,
+    "points_against": 1075.36,
+    "faab_remaining": null,
+    "waiver_position": 2,
+    "players": [
+      {
+        "id": "11631",
+        "name": "Brian Thomas Jr.",
+        "pos": "WR",
+        "nfl_team": "JAX",
+        "injury_status": null,
+        "depth_chart_order": 3,
+        "is_starter": false,
+        "is_ir": false,
+        "bye_week": 7
+      },
+      {
+        "id": "12489",
+        "name": "RJ Harvey",
+        "pos": "RB",
+        "nfl_team": "DEN",
+        "injury_status": "IR",
+        "depth_chart_order": 7,
+        "is_starter": false,
+        "is_ir": false,
+        "bye_week": 10
+      },
+      {
+        "id": "12493",
+        "name": "Oronde Gadsden",
+        "pos": "TE",
+        "nfl_team": "LAC",
+        "injury_status": "Questionable",
+        "depth_chart_order": 1,
+        "is_starter": false,
+        "is_ir": false,
+        "bye_week": 7
+      },
+      {
+        "id": "12519",
+        "name": "Luther Burden III",
+        "pos": "WR",
+        "nfl_team": "CHI",
+        "injury_status": "Questionable",
+        "depth_chart_order": 1,
+        "is_starter": false,
+        "is_ir": false,
+        "bye_week": 10
+      },
+      {
+        "id": "4881",
+        "name": "Lamar Jackson",
+        "pos": "QB",
+        "nfl_team": "BAL",
+        "injury_status": "IR",
+        "depth_chart_order": 2,
+        "is_starter": false,
+        "is_ir": false,
+        "bye_week": 13
+      },
+      {
+        "id": "5850",
+        "name": "Josh Jacobs",
+        "pos": "RB",
+        "nfl_team": "GB",
+        "injury_status": "Out",
+        "depth_chart_order": 4,
+        "is_starter": false,
+        "is_ir": false,
+        "bye_week": 11
+      },
+      {
+        "id": "5859",
+        "name": "A.J. Brown",
+        "pos": "WR",
+        "nfl_team": "NE",
+        "injury_status": "Out",
+        "depth_chart_order": 1,
+        "is_starter": true,
+        "is_ir": false,
+        "bye_week": 11
+      },
+      {
+        "id": "6794",
+        "name": "Justin Jefferson",
+        "pos": "WR",
+        "nfl_team": "MIN",
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "is_starter": true,
+        "is_ir": false,
+        "bye_week": 6
+      },
+      {
+        "id": "6797",
+        "name": "Justin Herbert",
+        "pos": "QB",
+        "nfl_team": "LAC",
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "is_starter": true,
+        "is_ir": false,
+        "bye_week": 7
+      },
+      {
+        "id": "8122",
+        "name": "Zonovan Knight",
+        "pos": "RB",
+        "nfl_team": "ARI",
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "is_starter": false,
+        "is_ir": false,
+        "bye_week": 14
+      },
+      {
+        "id": "8131",
+        "name": "Isaiah Likely",
+        "pos": "TE",
+        "nfl_team": "NYG",
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "is_starter": true,
+        "is_ir": false,
+        "bye_week": 8
+      },
+      {
+        "id": "8132",
+        "name": "Tyler Allgeier",
+        "pos": "RB",
+        "nfl_team": "ARI",
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "is_starter": true,
+        "is_ir": false,
+        "bye_week": 14
+      },
+      {
+        "id": "8148",
+        "name": "Jameson Williams",
+        "pos": "WR",
+        "nfl_team": "DET",
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "is_starter": true,
+        "is_ir": false,
+        "bye_week": 6
+      },
+      {
+        "id": "8259",
+        "name": "Cameron Dicker",
+        "pos": "K",
+        "nfl_team": "LAC",
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "is_starter": true,
+        "is_ir": false,
+        "bye_week": 7
+      },
+      {
+        "id": "9511",
+        "name": "Keaton Mitchell",
+        "pos": "RB",
+        "nfl_team": "LAC",
+        "injury_status": null,
+        "depth_chart_order": 3,
+        "is_starter": true,
+        "is_ir": false,
+        "bye_week": 7
+      },
+      {
+        "id": "CLE",
+        "name": "Cleveland Browns",
+        "pos": "DEF",
+        "nfl_team": "CLE",
+        "injury_status": null,
+        "depth_chart_order": null,
+        "is_starter": true,
+        "is_ir": false,
+        "bye_week": 11
+      }
+    ]
+  },
+  "last_matchup": {
+    "opponent": "PKessel's Coke Machine",
+    "my_points": 87.86,
+    "their_points": 82.42,
+    "my_starters": [
+      {
+        "slot": "QB",
+        "player": "Justin Herbert",
+        "player_id": "6797",
+        "points": 16.26
+      },
+      {
+        "slot": "RB1",
+        "player": "Tyler Allgeier",
+        "player_id": "8132",
+        "points": 1.4
+      },
+      {
+        "slot": "RB2",
+        "player": "Keaton Mitchell",
+        "player_id": "9511",
+        "points": -0.6
+      },
+      {
+        "slot": "WR1",
+        "player": "A.J. Brown",
+        "player_id": "5859",
+        "points": 4.7
+      },
+      {
+        "slot": "WR2",
+        "player": "Jameson Williams",
+        "player_id": "8148",
+        "points": 9.0
+      },
+      {
+        "slot": "TE",
+        "player": "Isaiah Likely",
+        "player_id": "8131",
+        "points": 26.7
+      },
+      {
+        "slot": "FLEX",
+        "player": "Justin Jefferson",
+        "player_id": "6794",
+        "points": 16.4
+      },
+      {
+        "slot": "K",
+        "player": "Cameron Dicker",
+        "player_id": "8259",
+        "points": 11.0
+      },
+      {
+        "slot": "DEF",
+        "player": "Cleveland Browns",
+        "player_id": "CLE",
+        "points": 3.0
+      }
+    ],
+    "my_bench": [
+      {
+        "player": "Brian Thomas Jr.",
+        "player_id": "11631",
+        "points": 5.9
+      },
+      {
+        "player": "RJ Harvey",
+        "player_id": "12489",
+        "points": 0.0
+      },
+      {
+        "player": "Oronde Gadsden",
+        "player_id": "12493",
+        "points": 1.7
+      },
+      {
+        "player": "Luther Burden III",
+        "player_id": "12519",
+        "points": 0.0
+      },
+      {
+        "player": "Lamar Jackson",
+        "player_id": "4881",
+        "points": 0.0
+      },
+      {
+        "player": "Josh Jacobs",
+        "player_id": "5850",
+        "points": 0.0
+      },
+      {
+        "player": "Zonovan Knight",
+        "player_id": "8122",
+        "points": 1.9
+      }
+    ],
+    "their_starters": [
+      {
+        "slot": "QB",
+        "player": "Jared Goff",
+        "player_id": "3163",
+        "points": 20.42
+      },
+      {
+        "slot": "RB1",
+        "player": "Ollie Gordon II",
+        "player_id": "12495",
+        "points": 15.5
+      },
+      {
+        "slot": "RB2",
+        "player": "Javonte Williams",
+        "player_id": "7588",
+        "points": 6.7
+      },
+      {
+        "slot": "WR1",
+        "player": "Jalen Coker",
+        "player_id": "11646",
+        "points": 0.3
+      },
+      {
+        "slot": "WR2",
+        "player": "Christian Watson",
+        "player_id": "8167",
+        "points": 6.7
+      },
+      {
+        "slot": "TE",
+        "player": "Sam LaPorta",
+        "player_id": "10859",
+        "points": 2.6
+      },
+      {
+        "slot": "FLEX",
+        "player": "Parker Washington",
+        "player_id": "9487",
+        "points": 28.2
+      },
+      {
+        "slot": "K",
+        "player": "Tyler Loop",
+        "player_id": "12711",
+        "points": 0.0
+      },
+      {
+        "slot": "DEF",
+        "player": "New England Patriots",
+        "player_id": "NE",
+        "points": 2.0
+      }
+    ]
+  },
+  "upcoming_matchup": {
+    "opponent": "mrkw",
+    "opponent_record": "6-4",
+    "their_starters": [
+      {
+        "slot": "QB",
+        "player": "Jordan Love",
+        "player_id": "6804",
+        "points": null
+      },
+      {
+        "slot": "RB1",
+        "player": "Jaylen Warren",
+        "player_id": "8228",
+        "points": null
+      },
+      {
+        "slot": "RB2",
+        "player": "Chuba Hubbard",
+        "player_id": "7594",
+        "points": null
+      },
+      {
+        "slot": "WR1",
+        "player": "Rashee Rice",
+        "player_id": "10229",
+        "points": null
+      },
+      {
+        "slot": "WR2",
+        "player": "Caleb Douglas",
+        "player_id": "13296",
+        "points": null
+      },
+      {
+        "slot": "TE",
+        "player": "Trey McBride",
+        "player_id": "8130",
+        "points": null
+      },
+      {
+        "slot": "FLEX",
+        "player": "Christian McCaffrey",
+        "player_id": "4034",
+        "points": null
+      },
+      {
+        "slot": "K",
+        "player": "Chris Boswell",
+        "player_id": "1945",
+        "points": null
+      },
+      {
+        "slot": "DEF",
+        "player": "Detroit Lions",
+        "player_id": "DET",
+        "points": null
+      }
+    ]
+  },
+  "other_teams": [
+    {
+      "name": "chacetheace48",
+      "record": "5-5",
+      "faab_remaining": null,
+      "positional_counts": {
+        "DEF": 1,
+        "K": 1,
+        "QB": 1,
+        "RB": 7,
+        "TE": 1,
+        "WR": 6
+      },
+      "surplus": [
+        "RB",
+        "WR"
+      ],
+      "recent_adds": [
+        "Corey Kiner",
+        "Aaron Rodgers",
+        "Devin Singletary",
+        "Audric Estime"
+      ],
+      "recent_drops": [
+        "Nicholas Singleton",
+        "Malik Willis",
+        "Terrance Ferguson",
+        "Emanuel Wilson"
+      ],
+      "players": [
+        {
+          "id": "11579",
+          "name": "Audric Estime",
+          "pos": "RB",
+          "nfl_team": "NO",
+          "injury_status": null,
+          "depth_chart_order": 3,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "12491",
+          "name": "Corey Kiner",
+          "pos": "RB",
+          "nfl_team": "NE",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "12501",
+          "name": "Matthew Golden",
+          "pos": "WR",
+          "nfl_team": "GB",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "12506",
+          "name": "Harold Fannin Jr.",
+          "pos": "TE",
+          "nfl_team": "CLE",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "12507",
+          "name": "Omarion Hampton",
+          "pos": "RB",
+          "nfl_team": "LAC",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "13274",
+          "name": "Germie Bernard",
+          "pos": "WR",
+          "nfl_team": "PIT",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 9
+        },
+        {
+          "id": "13276",
+          "name": "Omar Cooper Jr.",
+          "pos": "WR",
+          "nfl_team": "NYJ",
+          "injury_status": "Out",
+          "depth_chart_order": 3,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "13286",
+          "name": "Jadarian Price",
+          "pos": "RB",
+          "nfl_team": "SEA",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "13287",
+          "name": "Jeremiyah Love",
+          "pos": "RB",
+          "nfl_team": "ARI",
+          "injury_status": "IR",
+          "depth_chart_order": 7,
+          "is_starter": false,
+          "is_ir": true,
+          "bye_week": 14
+        },
+        {
+          "id": "13294",
+          "name": "Makai Lemon",
+          "pos": "WR",
+          "nfl_team": "PHI",
+          "injury_status": null,
+          "depth_chart_order": 3,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "13424",
+          "name": "Seth McGowan",
+          "pos": "RB",
+          "nfl_team": "IND",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "6083",
+          "name": "Matt Gay",
+          "pos": "K",
+          "nfl_team": "LV",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "6130",
+          "name": "Devin Singletary",
+          "pos": "RB",
+          "nfl_team": "NYG",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "8146",
+          "name": "Garrett Wilson",
+          "pos": "WR",
+          "nfl_team": "NYJ",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "9488",
+          "name": "Jaxon Smith-Njigba",
+          "pos": "WR",
+          "nfl_team": "SEA",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "96",
+          "name": "Aaron Rodgers",
+          "pos": "QB",
+          "nfl_team": "PIT",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 9
+        },
+        {
+          "id": "JAX",
+          "name": "Jacksonville Jaguars",
+          "pos": "DEF",
+          "nfl_team": "JAX",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        }
+      ]
+    },
+    {
+      "name": "bsummy51",
+      "record": "3-7",
+      "faab_remaining": null,
+      "positional_counts": {
+        "DEF": 1,
+        "K": 1,
+        "QB": 2,
+        "RB": 4,
+        "TE": 2,
+        "WR": 6
+      },
+      "surplus": [
+        "WR"
+      ],
+      "recent_adds": [
+        "George Kittle",
+        "Spencer Shrader",
+        "Jordyn Tyson",
+        "Breece Hall"
+      ],
+      "recent_drops": [
+        "Ty Johnson",
+        "Nick Folk",
+        "George Kittle",
+        "Tetairoa McMillan"
+      ],
+      "players": [
+        {
+          "id": "11560",
+          "name": "Caleb Williams",
+          "pos": "QB",
+          "nfl_team": "CHI",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "11610",
+          "name": "Malik Washington",
+          "pos": "WR",
+          "nfl_team": "MIA",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "12185",
+          "name": "Spencer Shrader",
+          "pos": "K",
+          "nfl_team": "IND",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "12474",
+          "name": "Woody Marks",
+          "pos": "RB",
+          "nfl_team": "HOU",
+          "injury_status": "Out",
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "12490",
+          "name": "Bhayshul Tuten",
+          "pos": "RB",
+          "nfl_team": "JAX",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "13281",
+          "name": "Jordyn Tyson",
+          "pos": "WR",
+          "nfl_team": "NO",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "pos": "QB",
+          "nfl_team": "KC",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 5
+        },
+        {
+          "id": "4217",
+          "name": "George Kittle",
+          "pos": "TE",
+          "nfl_team": "SF",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "4866",
+          "name": "Saquon Barkley",
+          "pos": "RB",
+          "nfl_team": "PHI",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "5022",
+          "name": "Dallas Goedert",
+          "pos": "TE",
+          "nfl_team": "PHI",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "5045",
+          "name": "Courtland Sutton",
+          "pos": "WR",
+          "nfl_team": "DEN",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "8134",
+          "name": "Khalil Shakir",
+          "pos": "WR",
+          "nfl_team": "BUF",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "8155",
+          "name": "Breece Hall",
+          "pos": "RB",
+          "nfl_team": "NYJ",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "9502",
+          "name": "Tank Dell",
+          "pos": "WR",
+          "nfl_team": "HOU",
+          "injury_status": null,
+          "depth_chart_order": 3,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "9997",
+          "name": "Zay Flowers",
+          "pos": "WR",
+          "nfl_team": "BAL",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "BAL",
+          "name": "Baltimore Ravens",
+          "pos": "DEF",
+          "nfl_team": "BAL",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        }
+      ]
+    },
+    {
+      "name": "AndrewKyne",
+      "record": "8-2",
+      "faab_remaining": null,
+      "positional_counts": {
+        "DEF": 2,
+        "K": 1,
+        "QB": 2,
+        "RB": 4,
+        "TE": 3,
+        "WR": 4
+      },
+      "surplus": [],
+      "recent_adds": [
+        "Indianapolis Colts",
+        "Pat Freiermuth",
+        "Kansas City Chiefs"
+      ],
+      "recent_drops": [
+        "Kansas City Chiefs",
+        "Hunter Henry",
+        "Roschon Johnson"
+      ],
+      "players": [
+        {
+          "id": "10236",
+          "name": "Dalton Kincaid",
+          "pos": "TE",
+          "nfl_team": "BUF",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "11624",
+          "name": "Xavier Worthy",
+          "pos": "WR",
+          "nfl_team": "KC",
+          "injury_status": null,
+          "depth_chart_order": 3,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 5
+        },
+        {
+          "id": "11786",
+          "name": "Cam Little",
+          "pos": "K",
+          "nfl_team": "JAX",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "12529",
+          "name": "TreVeyon Henderson",
+          "pos": "RB",
+          "nfl_team": "NE",
+          "injury_status": "IR",
+          "depth_chart_order": 5,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "6770",
+          "name": "Joe Burrow",
+          "pos": "QB",
+          "nfl_team": "CIN",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "6786",
+          "name": "CeeDee Lamb",
+          "pos": "WR",
+          "nfl_team": "DAL",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 14
+        },
+        {
+          "id": "6801",
+          "name": "Tee Higgins",
+          "pos": "WR",
+          "nfl_team": "CIN",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "6806",
+          "name": "J.K. Dobbins",
+          "pos": "RB",
+          "nfl_team": "DEN",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "7002",
+          "name": "Juwan Johnson",
+          "pos": "TE",
+          "nfl_team": "NO",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "7525",
+          "name": "DeVonta Smith",
+          "pos": "WR",
+          "nfl_team": "PHI",
+          "injury_status": "Out",
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "7600",
+          "name": "Pat Freiermuth",
+          "pos": "TE",
+          "nfl_team": "PIT",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 9
+        },
+        {
+          "id": "8136",
+          "name": "Rachaad White",
+          "pos": "RB",
+          "nfl_team": "WAS",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "8183",
+          "name": "Brock Purdy",
+          "pos": "QB",
+          "nfl_team": "SF",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB",
+          "nfl_team": "CIN",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "IND",
+          "name": "Indianapolis Colts",
+          "pos": "DEF",
+          "nfl_team": "IND",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "PIT",
+          "name": "Pittsburgh Steelers",
+          "pos": "DEF",
+          "nfl_team": "PIT",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 9
+        }
+      ]
+    },
+    {
+      "name": "Jerlichman411",
+      "record": "2-8",
+      "faab_remaining": null,
+      "positional_counts": {
+        "DEF": 1,
+        "K": 1,
+        "QB": 2,
+        "RB": 4,
+        "TE": 2,
+        "WR": 6
+      },
+      "surplus": [
+        "WR"
+      ],
+      "recent_adds": [],
+      "recent_drops": [],
+      "players": [
+        {
+          "id": "11564",
+          "name": "Drake Maye",
+          "pos": "QB",
+          "nfl_team": "NE",
+          "injury_status": "Out",
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "12527",
+          "name": "Ashton Jeanty",
+          "pos": "RB",
+          "nfl_team": "LV",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "12534",
+          "name": "Kyle Monangai",
+          "pos": "RB",
+          "nfl_team": "CHI",
+          "injury_status": "Out",
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "13414",
+          "name": "Kaelon Black",
+          "pos": "RB",
+          "nfl_team": "SF",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "2216",
+          "name": "Mike Evans",
+          "pos": "WR",
+          "nfl_team": "SF",
+          "injury_status": "Out",
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "2747",
+          "name": "Jason Myers",
+          "pos": "K",
+          "nfl_team": "SEA",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "421",
+          "name": "Matthew Stafford",
+          "pos": "QB",
+          "nfl_team": "LAR",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "5846",
+          "name": "DK Metcalf",
+          "pos": "WR",
+          "nfl_team": "PIT",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 9
+        },
+        {
+          "id": "5927",
+          "name": "Terry McLaurin",
+          "pos": "WR",
+          "nfl_team": "WAS",
+          "injury_status": "IR",
+          "depth_chart_order": 6,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "7553",
+          "name": "Kyle Pitts Sr.",
+          "pos": "TE",
+          "nfl_team": "ATL",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "8121",
+          "name": "Romeo Doubs",
+          "pos": "WR",
+          "nfl_team": "NE",
+          "injury_status": "IR",
+          "depth_chart_order": 6,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "8137",
+          "name": "George Pickens",
+          "pos": "WR",
+          "nfl_team": "DAL",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 14
+        },
+        {
+          "id": "8676",
+          "name": "Rashid Shaheed",
+          "pos": "WR",
+          "nfl_team": "SEA",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "9480",
+          "name": "Brenton Strange",
+          "pos": "TE",
+          "nfl_team": "JAX",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "9509",
+          "name": "Bijan Robinson",
+          "pos": "RB",
+          "nfl_team": "ATL",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "LV",
+          "name": "Las Vegas Raiders",
+          "pos": "DEF",
+          "nfl_team": "LV",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        }
+      ]
+    },
+    {
+      "name": "St.Brown & Down",
+      "record": "5-5",
+      "faab_remaining": null,
+      "positional_counts": {
+        "DEF": 2,
+        "K": 1,
+        "QB": 1,
+        "RB": 3,
+        "TE": 2,
+        "WR": 7
+      },
+      "surplus": [
+        "WR"
+      ],
+      "recent_adds": [
+        "San Francisco 49ers",
+        "Tetairoa McMillan",
+        "Los Angeles Rams",
+        "New York Giants",
+        "Tre Tucker",
+        "Brock Bowers",
+        "Chris Godwin Jr."
+      ],
+      "recent_drops": [
+        "Jordyn Tyson",
+        "Breece Hall",
+        "New York Giants",
+        "Tampa Bay Buccaneers",
+        "Bucky Irving",
+        "Tyler Warren",
+        "Stefon Diggs",
+        "Parker Washington"
+      ],
+      "players": [
+        {
+          "id": "10213",
+          "name": "Tre Tucker",
+          "pos": "WR",
+          "nfl_team": "LV",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "11576",
+          "name": "Braelon Allen",
+          "pos": "RB",
+          "nfl_team": "NYJ",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "11604",
+          "name": "Brock Bowers",
+          "pos": "TE",
+          "nfl_team": "LV",
+          "injury_status": "Out",
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "12526",
+          "name": "Tetairoa McMillan",
+          "pos": "WR",
+          "nfl_team": "CAR",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 5
+        },
+        {
+          "id": "13298",
+          "name": "KC Concepcion Jr.",
+          "pos": "WR",
+          "nfl_team": "CLE",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "13345",
+          "name": "Jonah Coleman",
+          "pos": "RB",
+          "nfl_team": "DEN",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "3271",
+          "name": "Tyler Higbee",
+          "pos": "TE",
+          "nfl_team": "LAR",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "4037",
+          "name": "Chris Godwin Jr.",
+          "pos": "WR",
+          "nfl_team": "TB",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "7021",
+          "name": "Rico Dowdle",
+          "pos": "RB",
+          "nfl_team": "PIT",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 9
+        },
+        {
+          "id": "7526",
+          "name": "Jaylen Waddle",
+          "pos": "WR",
+          "nfl_team": "DEN",
+          "injury_status": "Out",
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "7569",
+          "name": "Nico Collins",
+          "pos": "WR",
+          "nfl_team": "HOU",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "7839",
+          "name": "Evan McPherson",
+          "pos": "K",
+          "nfl_team": "CIN",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "8142",
+          "name": "Alec Pierce",
+          "pos": "WR",
+          "nfl_team": "IND",
+          "injury_status": "IR",
+          "depth_chart_order": 9,
+          "is_starter": false,
+          "is_ir": true,
+          "bye_week": 13
+        },
+        {
+          "id": "9228",
+          "name": "Bryce Young",
+          "pos": "QB",
+          "nfl_team": "CAR",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 5
+        },
+        {
+          "id": "LAR",
+          "name": "Los Angeles Rams",
+          "pos": "DEF",
+          "nfl_team": "LAR",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "SF",
+          "name": "San Francisco 49ers",
+          "pos": "DEF",
+          "nfl_team": "SF",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        }
+      ]
+    },
+    {
+      "name": "Not Chace Approved",
+      "record": "6-4",
+      "faab_remaining": null,
+      "positional_counts": {
+        "DEF": 2,
+        "K": 1,
+        "QB": 2,
+        "RB": 6,
+        "TE": 2,
+        "WR": 4
+      },
+      "surplus": [
+        "RB"
+      ],
+      "recent_adds": [
+        "Hunter Henry",
+        "Tyler Bass",
+        "Green Bay Packers",
+        "Jake Ferguson"
+      ],
+      "recent_drops": [
+        "Tyjae Spears",
+        "Jake Ferguson",
+        "Andy Borregales",
+        "Rome Odunze"
+      ],
+      "players": [
+        {
+          "id": "11566",
+          "name": "Jayden Daniels",
+          "pos": "QB",
+          "nfl_team": "WAS",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "11632",
+          "name": "Malik Nabers",
+          "pos": "WR",
+          "nfl_team": "NYG",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "11655",
+          "name": "Tyrone Tracy Jr.",
+          "pos": "RB",
+          "nfl_team": "NYG",
+          "injury_status": "IR",
+          "depth_chart_order": 6,
+          "is_starter": false,
+          "is_ir": true,
+          "bye_week": 8
+        },
+        {
+          "id": "12469",
+          "name": "Dylan Sampson",
+          "pos": "RB",
+          "nfl_team": "CLE",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "13301",
+          "name": "Antonio Williams",
+          "pos": "WR",
+          "nfl_team": "WAS",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "13305",
+          "name": "Mike Washington Jr.",
+          "pos": "RB",
+          "nfl_team": "LV",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "13346",
+          "name": "Denzel Boston",
+          "pos": "WR",
+          "nfl_team": "CLE",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "3214",
+          "name": "Hunter Henry",
+          "pos": "TE",
+          "nfl_team": "NE",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "6790",
+          "name": "D'Andre Swift",
+          "pos": "RB",
+          "nfl_team": "CHI",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "7042",
+          "name": "Tyler Bass",
+          "pos": "K",
+          "nfl_team": "BUF",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "7523",
+          "name": "Trevor Lawrence",
+          "pos": "QB",
+          "nfl_team": "JAX",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "7547",
+          "name": "Amon-Ra St. Brown",
+          "pos": "WR",
+          "nfl_team": "DET",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "8138",
+          "name": "James Cook III",
+          "pos": "RB",
+          "nfl_team": "BUF",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "8150",
+          "name": "Kyren Williams",
+          "pos": "RB",
+          "nfl_team": "LAR",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "9484",
+          "name": "Tucker Kraft",
+          "pos": "TE",
+          "nfl_team": "GB",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "DEN",
+          "name": "Denver Broncos",
+          "pos": "DEF",
+          "nfl_team": "DEN",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "GB",
+          "name": "Green Bay Packers",
+          "pos": "DEF",
+          "nfl_team": "GB",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        }
+      ]
+    },
+    {
+      "name": "PKessel's Coke Machine",
+      "record": "5-5",
+      "faab_remaining": null,
+      "positional_counts": {
+        "DEF": 2,
+        "K": 1,
+        "QB": 1,
+        "RB": 4,
+        "TE": 2,
+        "WR": 6
+      },
+      "surplus": [
+        "WR"
+      ],
+      "recent_adds": [
+        "Bucky Irving",
+        "Stefon Diggs",
+        "Parker Washington",
+        "Puka Nacua"
+      ],
+      "recent_drops": [
+        "Tre Tucker",
+        "Chris Godwin Jr.",
+        "Josh Allen",
+        "Jonathan Taylor"
+      ],
+      "players": [
+        {
+          "id": "10859",
+          "name": "Sam LaPorta",
+          "pos": "TE",
+          "nfl_team": "DET",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "11584",
+          "name": "Bucky Irving",
+          "pos": "RB",
+          "nfl_team": "TB",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "11635",
+          "name": "Ladd McConkey",
+          "pos": "WR",
+          "nfl_team": "LAC",
+          "injury_status": "Out",
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "11646",
+          "name": "Jalen Coker",
+          "pos": "WR",
+          "nfl_team": "CAR",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 5
+        },
+        {
+          "id": "12495",
+          "name": "Ollie Gordon II",
+          "pos": "RB",
+          "nfl_team": "MIA",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "12711",
+          "name": "Tyler Loop",
+          "pos": "K",
+          "nfl_team": "BAL",
+          "injury_status": "IR",
+          "depth_chart_order": 3,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "2449",
+          "name": "Stefon Diggs",
+          "pos": "WR",
+          "nfl_team": "WAS",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "3163",
+          "name": "Jared Goff",
+          "pos": "QB",
+          "nfl_team": "DET",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "5012",
+          "name": "Mark Andrews",
+          "pos": "TE",
+          "nfl_team": "BAL",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "7588",
+          "name": "Javonte Williams",
+          "pos": "RB",
+          "nfl_team": "DAL",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 14
+        },
+        {
+          "id": "7611",
+          "name": "Rhamondre Stevenson",
+          "pos": "RB",
+          "nfl_team": "NE",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "8167",
+          "name": "Christian Watson",
+          "pos": "WR",
+          "nfl_team": "GB",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "9487",
+          "name": "Parker Washington",
+          "pos": "WR",
+          "nfl_team": "JAX",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "9493",
+          "name": "Puka Nacua",
+          "pos": "WR",
+          "nfl_team": "LAR",
+          "injury_status": "IR",
+          "depth_chart_order": 7,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "CHI",
+          "name": "Chicago Bears",
+          "pos": "DEF",
+          "nfl_team": "CHI",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "NE",
+          "name": "New England Patriots",
+          "pos": "DEF",
+          "nfl_team": "NE",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        }
+      ]
+    },
+    {
+      "name": "Big Ten All Star Team",
+      "record": "6-4",
+      "faab_remaining": null,
+      "positional_counts": {
+        "DEF": 1,
+        "K": 1,
+        "QB": 2,
+        "RB": 6,
+        "TE": 3,
+        "WR": 4
+      },
+      "surplus": [
+        "RB"
+      ],
+      "recent_adds": [
+        "George Kittle",
+        "Rome Odunze",
+        "Jonathan Taylor"
+      ],
+      "recent_drops": [
+        "George Kittle",
+        "Jake Ferguson",
+        "Puka Nacua"
+      ],
+      "players": [
+        {
+          "id": "11563",
+          "name": "Bo Nix",
+          "pos": "QB",
+          "nfl_team": "DEN",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "11586",
+          "name": "Blake Corum",
+          "pos": "RB",
+          "nfl_team": "LAR",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "11603",
+          "name": "AJ Barner",
+          "pos": "TE",
+          "nfl_team": "SEA",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "11620",
+          "name": "Rome Odunze",
+          "pos": "WR",
+          "nfl_team": "CHI",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "12504",
+          "name": "Kaleb Johnson",
+          "pos": "RB",
+          "nfl_team": "GB",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "12514",
+          "name": "Emeka Egbuka",
+          "pos": "WR",
+          "nfl_team": "TB",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "12517",
+          "name": "Colston Loveland",
+          "pos": "TE",
+          "nfl_team": "CHI",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "3451",
+          "name": "Ka'imi Fairbairn",
+          "pos": "K",
+          "nfl_team": "HOU",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "4983",
+          "name": "DJ Moore",
+          "pos": "WR",
+          "nfl_team": "BUF",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "5844",
+          "name": "T.J. Hockenson",
+          "pos": "TE",
+          "nfl_team": "MIN",
+          "injury_status": "Out",
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "6813",
+          "name": "Jonathan Taylor",
+          "pos": "RB",
+          "nfl_team": "IND",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "8151",
+          "name": "Kenneth Walker III",
+          "pos": "RB",
+          "nfl_team": "KC",
+          "injury_status": "Out",
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 5
+        },
+        {
+          "id": "8205",
+          "name": "Isiah Pacheco",
+          "pos": "RB",
+          "nfl_team": "DET",
+          "injury_status": "IR",
+          "depth_chart_order": 4,
+          "is_starter": false,
+          "is_ir": true,
+          "bye_week": 6
+        },
+        {
+          "id": "9753",
+          "name": "Zach Charbonnet",
+          "pos": "RB",
+          "nfl_team": "SEA",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "9756",
+          "name": "Jordan Addison",
+          "pos": "WR",
+          "nfl_team": "MIN",
+          "injury_status": "Out",
+          "depth_chart_order": 6,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB",
+          "nfl_team": "HOU",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "SEA",
+          "name": "Seattle Seahawks",
+          "pos": "DEF",
+          "nfl_team": "SEA",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        }
+      ]
+    },
+    {
+      "name": "mrkw",
+      "record": "6-4",
+      "faab_remaining": null,
+      "positional_counts": {
+        "DEF": 1,
+        "K": 1,
+        "QB": 2,
+        "RB": 7,
+        "TE": 1,
+        "WR": 4
+      },
+      "surplus": [
+        "RB"
+      ],
+      "recent_adds": [
+        "Chris Boswell",
+        "Detroit Lions"
+      ],
+      "recent_drops": [
+        "Chase McLaughlin",
+        "Los Angeles Rams"
+      ],
+      "players": [
+        {
+          "id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "pos": "RB",
+          "nfl_team": "JAX",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "10229",
+          "name": "Rashee Rice",
+          "pos": "WR",
+          "nfl_team": "KC",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 5
+        },
+        {
+          "id": "12512",
+          "name": "Quinshon Judkins",
+          "pos": "RB",
+          "nfl_team": "CLE",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "12533",
+          "name": "Jacory Croskey-Merritt",
+          "pos": "RB",
+          "nfl_team": "WAS",
+          "injury_status": "IR",
+          "depth_chart_order": 7,
+          "is_starter": false,
+          "is_ir": true,
+          "bye_week": 7
+        },
+        {
+          "id": "12545",
+          "name": "Tyler Shough",
+          "pos": "QB",
+          "nfl_team": "NO",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "13279",
+          "name": "Carnell Tate",
+          "pos": "WR",
+          "nfl_team": "TEN",
+          "injury_status": "Out",
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 9
+        },
+        {
+          "id": "13296",
+          "name": "Caleb Douglas",
+          "pos": "WR",
+          "nfl_team": "MIA",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "1945",
+          "name": "Chris Boswell",
+          "pos": "K",
+          "nfl_team": "PIT",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 9
+        },
+        {
+          "id": "4034",
+          "name": "Christian McCaffrey",
+          "pos": "RB",
+          "nfl_team": "SF",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "4199",
+          "name": "Aaron Jones Sr.",
+          "pos": "RB",
+          "nfl_team": "MIN",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "6804",
+          "name": "Jordan Love",
+          "pos": "QB",
+          "nfl_team": "GB",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "7594",
+          "name": "Chuba Hubbard",
+          "pos": "RB",
+          "nfl_team": "CAR",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 5
+        },
+        {
+          "id": "8126",
+          "name": "Wan'Dale Robinson",
+          "pos": "WR",
+          "nfl_team": "TEN",
+          "injury_status": "IR",
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 9
+        },
+        {
+          "id": "8130",
+          "name": "Trey McBride",
+          "pos": "TE",
+          "nfl_team": "ARI",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 14
+        },
+        {
+          "id": "8228",
+          "name": "Jaylen Warren",
+          "pos": "RB",
+          "nfl_team": "PIT",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 9
+        },
+        {
+          "id": "DET",
+          "name": "Detroit Lions",
+          "pos": "DEF",
+          "nfl_team": "DET",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        }
+      ]
+    },
+    {
+      "name": "ccharron33",
+      "record": "6-4",
+      "faab_remaining": null,
+      "positional_counts": {
+        "DEF": 2,
+        "K": 1,
+        "QB": 2,
+        "RB": 6,
+        "TE": 1,
+        "WR": 5
+      },
+      "surplus": [
+        "RB",
+        "WR"
+      ],
+      "recent_adds": [
+        "Buffalo Bills",
+        "Tyler Warren",
+        "Josh Allen",
+        "Brandon Aiyuk"
+      ],
+      "recent_drops": [
+        "Dameon Pierce",
+        "DeMario Douglas",
+        "Brock Bowers",
+        "Indianapolis Colts"
+      ],
+      "players": [
+        {
+          "id": "11533",
+          "name": "Brandon Aubrey",
+          "pos": "K",
+          "nfl_team": "DAL",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 14
+        },
+        {
+          "id": "11637",
+          "name": "Keon Coleman",
+          "pos": "WR",
+          "nfl_team": "BUF",
+          "injury_status": null,
+          "depth_chart_order": 3,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "12518",
+          "name": "Tyler Warren",
+          "pos": "TE",
+          "nfl_team": "IND",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "13337",
+          "name": "Emmett Johnson",
+          "pos": "RB",
+          "nfl_team": "KC",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 5
+        },
+        {
+          "id": "2133",
+          "name": "Davante Adams",
+          "pos": "WR",
+          "nfl_team": "LAR",
+          "injury_status": "IR",
+          "depth_chart_order": 5,
+          "is_starter": false,
+          "is_ir": true,
+          "bye_week": 11
+        },
+        {
+          "id": "3294",
+          "name": "Dak Prescott",
+          "pos": "QB",
+          "nfl_team": "DAL",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 14
+        },
+        {
+          "id": "4035",
+          "name": "Alvin Kamara",
+          "pos": "RB",
+          "nfl_team": "NO",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "4984",
+          "name": "Josh Allen",
+          "pos": "QB",
+          "nfl_team": "BUF",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "5947",
+          "name": "Jakobi Meyers",
+          "pos": "WR",
+          "nfl_team": "JAX",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "5967",
+          "name": "Tony Pollard",
+          "pos": "RB",
+          "nfl_team": "TEN",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 9
+        },
+        {
+          "id": "6803",
+          "name": "Brandon Aiyuk",
+          "pos": "WR",
+          "nfl_team": "SF",
+          "injury_status": "DNR",
+          "depth_chart_order": 9,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "7543",
+          "name": "Travis Etienne Jr.",
+          "pos": "RB",
+          "nfl_team": "NO",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "8112",
+          "name": "Drake London",
+          "pos": "WR",
+          "nfl_team": "ATL",
+          "injury_status": "Questionable",
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "8408",
+          "name": "Jordan Mason",
+          "pos": "RB",
+          "nfl_team": "MIN",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "9221",
+          "name": "Jahmyr Gibbs",
+          "pos": "RB",
+          "nfl_team": "DET",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "BUF",
+          "name": "Buffalo Bills",
+          "pos": "DEF",
+          "nfl_team": "BUF",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 7
+        },
+        {
+          "id": "MIN",
+          "name": "Minnesota Vikings",
+          "pos": "DEF",
+          "nfl_team": "MIN",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 6
+        }
+      ]
+    },
+    {
+      "name": "eo33",
+      "record": "5-5",
+      "faab_remaining": null,
+      "positional_counts": {
+        "DEF": 1,
+        "K": 1,
+        "QB": 2,
+        "RB": 5,
+        "TE": 1,
+        "WR": 7
+      },
+      "surplus": [
+        "RB",
+        "WR"
+      ],
+      "recent_adds": [
+        "Ryan Flournoy",
+        "Konata Mumpfield"
+      ],
+      "recent_drops": [
+        "Kyler Murray",
+        "Michael Wilson"
+      ],
+      "players": [
+        {
+          "id": "11581",
+          "name": "MarShawn Lloyd",
+          "pos": "RB",
+          "nfl_team": "GB",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "11625",
+          "name": "Adonai Mitchell",
+          "pos": "WR",
+          "nfl_team": "NYJ",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "1166",
+          "name": "Kirk Cousins",
+          "pos": "QB",
+          "nfl_team": "MIN",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "11783",
+          "name": "Ryan Flournoy",
+          "pos": "WR",
+          "nfl_team": "DAL",
+          "injury_status": null,
+          "depth_chart_order": 3,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 14
+        },
+        {
+          "id": "11792",
+          "name": "Will Reichard",
+          "pos": "K",
+          "nfl_team": "MIN",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "11834",
+          "name": "Devaughn Vele",
+          "pos": "WR",
+          "nfl_team": "NO",
+          "injury_status": null,
+          "depth_chart_order": 3,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "12481",
+          "name": "Cam Skattebo",
+          "pos": "RB",
+          "nfl_team": "NYG",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "12718",
+          "name": "Konata Mumpfield",
+          "pos": "WR",
+          "nfl_team": "LAR",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 11
+        },
+        {
+          "id": "1466",
+          "name": "Travis Kelce",
+          "pos": "TE",
+          "nfl_team": "KC",
+          "injury_status": "Questionable",
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 5
+        },
+        {
+          "id": "3198",
+          "name": "Derrick Henry",
+          "pos": "RB",
+          "nfl_team": "BAL",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 13
+        },
+        {
+          "id": "5872",
+          "name": "Deebo Samuel Sr.",
+          "pos": "WR",
+          "nfl_team": "SF",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "5892",
+          "name": "David Montgomery",
+          "pos": "RB",
+          "nfl_team": "HOU",
+          "injury_status": "Out",
+          "depth_chart_order": 1,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "6904",
+          "name": "Jalen Hurts",
+          "pos": "QB",
+          "nfl_team": "PHI",
+          "injury_status": "IR",
+          "depth_chart_order": 3,
+          "is_starter": false,
+          "is_ir": true,
+          "bye_week": 10
+        },
+        {
+          "id": "7564",
+          "name": "Ja'Marr Chase",
+          "pos": "WR",
+          "nfl_team": "CIN",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 6
+        },
+        {
+          "id": "7567",
+          "name": "Kenny Gainwell",
+          "pos": "RB",
+          "nfl_team": "TB",
+          "injury_status": null,
+          "depth_chart_order": 2,
+          "is_starter": false,
+          "is_ir": false,
+          "bye_week": 10
+        },
+        {
+          "id": "8144",
+          "name": "Chris Olave",
+          "pos": "WR",
+          "nfl_team": "NO",
+          "injury_status": null,
+          "depth_chart_order": 1,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 8
+        },
+        {
+          "id": "HOU",
+          "name": "Houston Texans",
+          "pos": "DEF",
+          "nfl_team": "HOU",
+          "injury_status": null,
+          "depth_chart_order": null,
+          "is_starter": true,
+          "is_ir": false,
+          "bye_week": 8
+        }
+      ]
+    }
+  ],
+  "free_agents": {
+    "DEF": [
+      {
+        "id": "TB",
+        "name": "Tampa Bay Buccaneers",
+        "pos": "DEF",
+        "nfl_team": "TB",
+        "trending_add": 206590,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": null,
+        "bye_week": 10
+      },
+      {
+        "id": "ARI",
+        "name": "Arizona Cardinals",
+        "pos": "DEF",
+        "nfl_team": "ARI",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": null,
+        "bye_week": 14
+      },
+      {
+        "id": "ATL",
+        "name": "Atlanta Falcons",
+        "pos": "DEF",
+        "nfl_team": "ATL",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": null,
+        "bye_week": 11
+      },
+      {
+        "id": "CAR",
+        "name": "Carolina Panthers",
+        "pos": "DEF",
+        "nfl_team": "CAR",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": null,
+        "bye_week": 5
+      }
+    ],
+    "K": [
+      {
+        "id": "6650",
+        "name": "Chase McLaughlin",
+        "pos": "K",
+        "nfl_team": "TB",
+        "trending_add": 310416,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "bye_week": 10
+      },
+      {
+        "id": "2020",
+        "name": "Cairo Santos",
+        "pos": "K",
+        "nfl_team": "CHI",
+        "trending_add": 255885,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "bye_week": 10
+      },
+      {
+        "id": "5119",
+        "name": "Jason Sanders",
+        "pos": "K",
+        "nfl_team": "NYJ",
+        "trending_add": 113175,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "bye_week": 13
+      },
+      {
+        "id": "11261",
+        "name": "Andre Szmyt",
+        "pos": "K",
+        "nfl_team": "CLE",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "bye_week": 11
+      }
+    ],
+    "QB": [
+      {
+        "id": "4017",
+        "name": "Deshaun Watson",
+        "pos": "QB",
+        "nfl_team": "CLE",
+        "trending_add": 164544,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "bye_week": 11
+      },
+      {
+        "id": "13269",
+        "name": "Fernando Mendoza",
+        "pos": "QB",
+        "nfl_team": "LV",
+        "trending_add": 106392,
+        "trending_drop": 89752,
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "bye_week": 13
+      },
+      {
+        "id": "1837",
+        "name": "Jimmy Garoppolo",
+        "pos": "QB",
+        "nfl_team": null,
+        "trending_add": 73005,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": null,
+        "bye_week": null
+      },
+      {
+        "id": "11565",
+        "name": "J.J. McCarthy",
+        "pos": "QB",
+        "nfl_team": "NYG",
+        "trending_add": 70152,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "bye_week": 8
+      },
+      {
+        "id": "4892",
+        "name": "Baker Mayfield",
+        "pos": "QB",
+        "nfl_team": "TB",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": "Questionable",
+        "depth_chart_order": 1,
+        "bye_week": 10
+      },
+      {
+        "id": "12522",
+        "name": "Cam Ward",
+        "pos": "QB",
+        "nfl_team": "TEN",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "bye_week": 9
+      }
+    ],
+    "RB": [
+      {
+        "id": "5995",
+        "name": "Justice Hill",
+        "pos": "RB",
+        "nfl_team": "BAL",
+        "trending_add": 382923,
+        "trending_drop": 131022,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 13
+      },
+      {
+        "id": "4147",
+        "name": "Samaje Perine",
+        "pos": "RB",
+        "nfl_team": "CIN",
+        "trending_add": 93496,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 6
+      },
+      {
+        "id": "4663",
+        "name": "Austin Ekeler",
+        "pos": "RB",
+        "nfl_team": "WAS",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 7
+      },
+      {
+        "id": "11643",
+        "name": "Jaylen Wright",
+        "pos": "RB",
+        "nfl_team": "MIA",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 6
+      },
+      {
+        "id": "7608",
+        "name": "Khalil Herbert",
+        "pos": "RB",
+        "nfl_team": "ATL",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 11
+      },
+      {
+        "id": "11647",
+        "name": "Kimani Vidal",
+        "pos": "RB",
+        "nfl_team": "LAC",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 7
+      },
+      {
+        "id": "11729",
+        "name": "Sione Vaki",
+        "pos": "RB",
+        "nfl_team": "DET",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 6
+      },
+      {
+        "id": "12531",
+        "name": "Trevor Etienne",
+        "pos": "RB",
+        "nfl_team": "CAR",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 5
+      },
+      {
+        "id": "6039",
+        "name": "Ty Johnson",
+        "pos": "RB",
+        "nfl_team": "BUF",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 7
+      },
+      {
+        "id": "9508",
+        "name": "Tyjae Spears",
+        "pos": "RB",
+        "nfl_team": "TEN",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 9
+      }
+    ],
+    "TE": [
+      {
+        "id": "9482",
+        "name": "Michael Mayer",
+        "pos": "TE",
+        "nfl_team": "LV",
+        "trending_add": 1487385,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 13
+      },
+      {
+        "id": "12700",
+        "name": "Gavin Bartholomew",
+        "pos": "TE",
+        "nfl_team": "MIN",
+        "trending_add": 212931,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 6
+      },
+      {
+        "id": "2505",
+        "name": "Darren Waller",
+        "pos": "TE",
+        "nfl_team": "CAR",
+        "trending_add": 175203,
+        "trending_drop": 362385,
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "bye_week": 5
+      },
+      {
+        "id": "4993",
+        "name": "Mike Gesicki",
+        "pos": "TE",
+        "nfl_team": "CIN",
+        "trending_add": 159412,
+        "trending_drop": 105112,
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "bye_week": 6
+      },
+      {
+        "id": "11593",
+        "name": "Brevyn Spann-Ford",
+        "pos": "TE",
+        "nfl_team": "DAL",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "bye_week": 14
+      },
+      {
+        "id": "8111",
+        "name": "Cade Otton",
+        "pos": "TE",
+        "nfl_team": "TB",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "bye_week": 10
+      }
+    ],
+    "WR": [
+      {
+        "id": "10218",
+        "name": "Xavier Hutchinson",
+        "pos": "WR",
+        "nfl_team": "HOU",
+        "trending_add": 1275428,
+        "trending_drop": 0,
+        "injury_status": "Questionable",
+        "depth_chart_order": 2,
+        "bye_week": 8
+      },
+      {
+        "id": "12492",
+        "name": "Pat Bryant",
+        "pos": "WR",
+        "nfl_team": "DEN",
+        "trending_add": 709760,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 3,
+        "bye_week": 10
+      },
+      {
+        "id": "12499",
+        "name": "Elic Ayomanor",
+        "pos": "WR",
+        "nfl_team": "TEN",
+        "trending_add": 357804,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 3,
+        "bye_week": 9
+      },
+      {
+        "id": "9754",
+        "name": "Quentin Johnston",
+        "pos": "WR",
+        "nfl_team": "LAC",
+        "trending_add": 310982,
+        "trending_drop": 141981,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 7
+      },
+      {
+        "id": "9500",
+        "name": "Josh Downs",
+        "pos": "WR",
+        "nfl_team": "KC",
+        "trending_add": 107450,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 5
+      },
+      {
+        "id": "12509",
+        "name": "Tre' Harris",
+        "pos": "WR",
+        "nfl_team": "LAC",
+        "trending_add": 102868,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 3,
+        "bye_week": 7
+      },
+      {
+        "id": "13264",
+        "name": "Dohnte Meyers",
+        "pos": "WR",
+        "nfl_team": "CIN",
+        "trending_add": 85302,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 3,
+        "bye_week": 6
+      },
+      {
+        "id": "3155",
+        "name": "Laquon Treadwell",
+        "pos": "WR",
+        "nfl_team": "IND",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "bye_week": 13
+      },
+      {
+        "id": "7812",
+        "name": "Simi Fehoko",
+        "pos": "WR",
+        "nfl_team": "ARI",
+        "trending_add": 0,
+        "trending_drop": 0,
+        "injury_status": null,
+        "depth_chart_order": 1,
+        "bye_week": 14
+      },
+      {
+        "id": "6427",
+        "name": "Ashton Dulin",
+        "pos": "WR",
+        "nfl_team": "IND",
+        "trending_add": 0,
+        "trending_drop": 112716,
+        "injury_status": null,
+        "depth_chart_order": 2,
+        "bye_week": 13
+      }
+    ]
+  },
+  "league_activity": [
+    {
+      "week": 10,
+      "type": "free_agent",
+      "description": "Free agent: added Ryan Flournoy (eo33); dropped Kyler Murray (eo33)"
+    },
+    {
+      "week": 10,
+      "type": "free_agent",
+      "description": "Free agent: added Chris Boswell (mrkw); dropped Chase McLaughlin (mrkw)"
+    },
+    {
+      "week": 10,
+      "type": "free_agent",
+      "description": "Free agent: added Hunter Henry (Not Chace Approved); dropped Tyjae Spears (Not Chace Approved)"
+    },
+    {
+      "week": 10,
+      "type": "free_agent",
+      "description": "Free agent: added Zonovan Knight (NotASmurf); dropped Tank Bigsby (NotASmurf)"
+    },
+    {
+      "week": 10,
+      "type": "free_agent",
+      "description": "Free agent: dropped Ty Johnson (bsummy51)"
+    },
+    {
+      "week": 10,
+      "type": "trade",
+      "description": "Trade: added George Kittle (bsummy51); dropped George Kittle (Big Ten All Star Team)"
+    },
+    {
+      "week": 10,
+      "type": "free_agent",
+      "description": "Free agent: added Indianapolis Colts (AndrewKyne); dropped Kansas City Chiefs (AndrewKyne)"
+    },
+    {
+      "week": 10,
+      "type": "free_agent",
+      "description": "Free agent: added San Francisco 49ers (St.Brown & Down)"
+    },
+    {
+      "week": 10,
+      "type": "free_agent",
+      "description": "Free agent: added Corey Kiner (chacetheace48); dropped Nicholas Singleton (chacetheace48)"
+    },
+    {
+      "week": 10,
+      "type": "free_agent",
+      "description": "Free agent: added Aaron Rodgers (chacetheace48); dropped Malik Willis (chacetheace48)"
+    },
+    {
+      "week": 10,
+      "type": "free_agent",
+      "description": "Free agent: added Pat Freiermuth (AndrewKyne); dropped Hunter Henry (AndrewKyne)"
+    },
+    {
+      "week": 9,
+      "type": "waiver",
+      "description": "Waiver: added Spencer Shrader (bsummy51); dropped Nick Folk (bsummy51)"
+    },
+    {
+      "week": 9,
+      "type": "trade",
+      "description": "Trade: added George Kittle (Big Ten All Star Team); dropped George Kittle (bsummy51)"
+    },
+    {
+      "week": 9,
+      "type": "waiver",
+      "description": "Waiver: added Konata Mumpfield (ccharron33) [FAILED]"
+    },
+    {
+      "week": 9,
+      "type": "waiver",
+      "description": "Waiver: added Audric Estime (eo33) [FAILED]"
+    },
+    {
+      "week": 9,
+      "type": "waiver",
+      "description": "Waiver: added Konata Mumpfield (eo33); dropped Michael Wilson (eo33)"
+    },
+    {
+      "week": 9,
+      "type": "trade",
+      "description": "Trade: added Tetairoa McMillan (St.Brown & Down), Jordyn Tyson (bsummy51), Breece Hall (bsummy51); dropped Tetairoa McMillan (bsummy51), Jordyn Tyson (St.Brown & Down), Breece Hall (St.Brown & Down)"
+    },
+    {
+      "week": 9,
+      "type": "waiver",
+      "description": "Waiver: added Spencer Shrader (Not Chace Approved) [FAILED]"
+    },
+    {
+      "week": 9,
+      "type": "waiver",
+      "description": "Waiver: added Tyler Bass (Not Chace Approved); dropped Jake Ferguson (Not Chace Approved)"
+    },
+    {
+      "week": 9,
+      "type": "waiver",
+      "description": "Waiver: added Indianapolis Colts (Not Chace Approved) [FAILED]"
+    },
+    {
+      "week": 9,
+      "type": "waiver",
+      "description": "Waiver: added Los Angeles Rams (Not Chace Approved) [FAILED]"
+    },
+    {
+      "week": 9,
+      "type": "waiver",
+      "description": "Waiver: added Green Bay Packers (Not Chace Approved); dropped Andy Borregales (Not Chace Approved)"
+    },
+    {
+      "week": 9,
+      "type": "waiver",
+      "description": "Waiver: added Los Angeles Rams (St.Brown & Down); dropped New York Giants (St.Brown & Down)"
+    },
+    {
+      "week": 9,
+      "type": "waiver",
+      "description": "Waiver: added Devin Singletary (St.Brown & Down) [FAILED]"
+    },
+    {
+      "week": 9,
+      "type": "free_agent",
+      "description": "Free agent: added Buffalo Bills (ccharron33); dropped Dameon Pierce (ccharron33)"
+    },
+    {
+      "week": 9,
+      "type": "waiver",
+      "description": "Waiver: added Devin Singletary (chacetheace48); dropped Terrance Ferguson (chacetheace48)"
+    },
+    {
+      "week": 9,
+      "type": "waiver",
+      "description": "Waiver: added Audric Estime (chacetheace48) [FAILED]"
+    },
+    {
+      "week": 9,
+      "type": "waiver",
+      "description": "Waiver: added Audric Estime (chacetheace48); dropped Emanuel Wilson (chacetheace48)"
+    },
+    {
+      "week": 9,
+      "type": "free_agent",
+      "description": "Free agent: added Detroit Lions (mrkw); dropped Los Angeles Rams (mrkw)"
+    },
+    {
+      "week": 9,
+      "type": "free_agent",
+      "description": "Free agent: added New York Giants (St.Brown & Down); dropped Tampa Bay Buccaneers (St.Brown & Down)"
+    },
+    {
+      "week": 9,
+      "type": "free_agent",
+      "description": "Free agent: dropped DeMario Douglas (ccharron33)"
+    },
+    {
+      "week": 9,
+      "type": "trade",
+      "description": "Trade: added Tre Tucker (St.Brown & Down), Bucky Irving (PKessel's Coke Machine), Brock Bowers (St.Brown & Down), Tyler Warren (ccharron33), Stefon Diggs (PKessel's Coke Machine), Chris Godwin Jr. (St.Brown & Down), Josh Allen (ccharron33), Parker Washington (PKessel's Coke Machine); dropped Tre Tucker (PKessel's Coke Machine), Bucky Irving (St.Brown & Down), Brock Bowers (ccharron33), Tyler Warren (St.Brown & Down), Stefon Diggs (St.Brown & Down), Chris Godwin Jr. (PKessel's Coke Machine), Josh Allen (PKessel's Coke Machine), Parker Washington (St.Brown & Down)"
+    },
+    {
+      "week": 9,
+      "type": "trade",
+      "description": "Trade: added Rome Odunze (Big Ten All Star Team), Jake Ferguson (Not Chace Approved); dropped Rome Odunze (Not Chace Approved), Jake Ferguson (Big Ten All Star Team)"
+    },
+    {
+      "week": 9,
+      "type": "trade",
+      "description": "Trade: added Jonathan Taylor (Big Ten All Star Team), Puka Nacua (PKessel's Coke Machine); dropped Jonathan Taylor (PKessel's Coke Machine), Puka Nacua (Big Ten All Star Team)"
+    },
+    {
+      "week": 9,
+      "type": "free_agent",
+      "description": "Free agent: added Brandon Aiyuk (ccharron33); dropped Indianapolis Colts (ccharron33)"
+    },
+    {
+      "week": 9,
+      "type": "free_agent",
+      "description": "Free agent: added Kansas City Chiefs (AndrewKyne)"
+    },
+    {
+      "week": 9,
+      "type": "free_agent",
+      "description": "Free agent: dropped Roschon Johnson (AndrewKyne)"
+    }
+  ],
+  "prior_analysis": null,
+  "standings": [
+    {
+      "team": "AndrewKyne",
+      "wins": 8,
+      "losses": 2,
+      "ties": 0,
+      "points_for": 1267.54
+    },
+    {
+      "team": "ccharron33",
+      "wins": 6,
+      "losses": 4,
+      "ties": 0,
+      "points_for": 1302.84
+    },
+    {
+      "team": "Not Chace Approved",
+      "wins": 6,
+      "losses": 4,
+      "ties": 0,
+      "points_for": 1258.96
+    },
+    {
+      "team": "mrkw",
+      "wins": 6,
+      "losses": 4,
+      "ties": 0,
+      "points_for": 1215.68
+    },
+    {
+      "team": "Big Ten All Star Team",
+      "wins": 6,
+      "losses": 4,
+      "ties": 0,
+      "points_for": 1015.34
+    },
+    {
+      "team": "PKessel's Coke Machine",
+      "wins": 5,
+      "losses": 5,
+      "ties": 0,
+      "points_for": 1221.2
+    },
+    {
+      "team": "eo33",
+      "wins": 5,
+      "losses": 5,
+      "ties": 0,
+      "points_for": 1176.38
+    },
+    {
+      "team": "chacetheace48",
+      "wins": 5,
+      "losses": 5,
+      "ties": 0,
+      "points_for": 1124.26
+    },
+    {
+      "team": "St.Brown & Down",
+      "wins": 5,
+      "losses": 5,
+      "ties": 0,
+      "points_for": 1020.56
+    },
+    {
+      "team": "bsummy51",
+      "wins": 3,
+      "losses": 7,
+      "ties": 0,
+      "points_for": 1057.26
+    },
+    {
+      "team": "NotASmurf",
+      "wins": 3,
+      "losses": 7,
+      "ties": 0,
+      "points_for": 858.34
+    },
+    {
+      "team": "Jerlichman411",
+      "wins": 2,
+      "losses": 8,
+      "ties": 0,
+      "points_for": 1041.8
+    }
+  ],
+  "directive": null
+}
