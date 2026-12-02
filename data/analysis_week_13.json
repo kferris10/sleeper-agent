@@ -1,0 +1,168 @@
+{
+  "recap": {
+    "summary": "Week 12 was a 68.5-104.02 loss to chacetheace48 that dropped us to 3-9 and ended any mathematical playoff hope. The decisive damage was two zeros in starting slots: Justin Herbert never cleared concussion protocol and did not play against New England, and Keaton Mitchell posted 0.0. The packet flagged the Herbert risk explicitly and recommended a quarterback claim as insurance - but none of last week's three waiver claims were executed (Lamar Jackson, Tampa Bay and Keaton Mitchell are all still on the roster and no QB was added), so the hedge that existed on paper never existed in Sleeper. The RB2 call was also reversed in practice: the packet named Samaje Perine at RB2, Mitchell started instead and scored 0.0 while Perine put up 6.4 on the bench. Where the packet was followed it was right - Allgeier 16.6, Jefferson 15.4, Jameson Williams 14.0, and the FLEX call of Burden (7.5) over Brian Thomas Jr. (1.7) was correct this time. Standings math for the final week: we are 11th at 3-9; Jerlichman411 is 2-10 with 1183 PF to our 999.98. We finish 12th ONLY if we lose this week and Jerlichman411 wins (both 3-10, and their points tiebreaker is 183 ahead - unreachable in one game). If we win, we are safe regardless. So the entire final week collapses into one objective: beat ccharron33. We are the underdog against Josh Allen and Jahmyr Gibbs, which means ceiling over floor on every close call.",
+    "what_worked": [
+      "Tyler Allgeier 16.6 - the read that he was still the best body in our backfield held up even with the committee concern",
+      "Justin Jefferson 15.4 and Jameson Williams 14.0 - the WR core did its job; those two plus Allgeier were 68% of our score",
+      "FLEX: Luther Burden III 7.5 over Brian Thomas Jr. 1.7 - the role-over-box-score reasoning was correct",
+      "Cleveland at DEF for 7.0 - a legal, non-bye defense with zero manual intervention required, which fixed the week 11 self-inflicted zero"
+    ],
+    "what_hurt": [
+      "QB 0.0: Herbert was in concussion protocol all week and did not play. The packet called this 'the highest-priority item' and the fix - claim a backup QB - was never executed",
+      "RB2 0.0: Keaton Mitchell started over the recommended Samaje Perine (6.4 on the bench)",
+      "Zero of three waiver claims were processed, so the roster entering week 13 is identical to the one that scored 68.5",
+      "Three dead bench spots again (Lamar Jackson IR + BAL bye week 13, A.J. Brown IR, Oronde Gadsden 0.0) produced nothing"
+    ],
+    "self_grade": "D - the analysis correctly identified both zeros before they happened and still shipped a packet whose survival depended on manual in-week intervention. Grading my own work honestly: naming the risk is not managing the risk. This week the lineup below is built from players already rostered and needs exactly ONE conditional action, stated in one sentence at the top of the QB slot."
+  },
+  "lineup": [
+    {
+      "slot": "QB",
+      "player_id": "6797",
+      "player": "Justin Herbert",
+      "reason": "THE ONE MANUAL ACTION IN THIS PACKET: Harbaugh confirmed Monday that Herbert remains in the NFL's concussion protocol entering Week 13 and his availability against Tampa Bay is uncertain; he already missed Week 12 against New England, which is where our 0.0 came from. He is still the only quarterback on the roster (Lamar Jackson is on IR and Baltimore is on bye in week 13, so Jackson is literally unplayable), so he is the only legal name for this slot today. ACTION - check the Friday/Saturday report and the Sunday inactives: if Herbert has not cleared protocol, start the quarterback claimed on waiver #1 (Sam Darnold, or whichever fallback landed) in this slot. Do not leave Herbert active if he is ruled out. This is the third straight week the QB slot has been the pivot point of the packet; please set a phone reminder for Sunday morning."
+    },
+    {
+      "slot": "RB1",
+      "player_id": "5850",
+      "player": "Josh Jacobs",
+      "reason": "The single biggest positive swing on this roster in a month. Jacobs has been out since fracturing his right ring finger in Week 9, but Ian Rapoport reported he is expected to play Sunday at New Orleans, and LaFleur said he could return in Week 13 with padded practice as the true test. He is still carrying a Questionable tag, so confirm he practiced in pads Wednesday/Thursday. A healthy Jacobs in a lead role against the Saints is a bellcow with touchdown equity - exactly the ceiling swing an underdog needs. If he is ruled out or opens as a limited split, move Keaton Mitchell (9511) into this slot and push Burden to FLEX unchanged."
+    },
+    {
+      "slot": "RB2",
+      "player_id": "8132",
+      "player": "Tyler Allgeier",
+      "reason": "Role just moved back in our favor: Bam Knight - the committee partner whose return collapsed Allgeier's floor in week 11 - is expected to miss this week, leaving Allgeier to handle the majority of Arizona's backfield work. He is coming off 21 carries for 83 yards against Washington, his second-highest rushing total of the season, and scored 16.6 for us in week 12. Volume-driven, no designation, no bye until week 14. Locked in."
+    },
+    {
+      "slot": "WR1",
+      "player_id": "6794",
+      "player": "Justin Jefferson",
+      "reason": "Best player on the roster, no designation, no bye. We need a 25-point outlier from someone to beat a team averaging over 130 points a game, and he is the most likely source of one. Automatic start."
+    },
+    {
+      "slot": "WR2",
+      "player_id": "8148",
+      "player": "Jameson Williams",
+      "reason": "Full-time role in Detroit's offense and 14.0 and 19.3 in his last two games for us. A.J. Brown remains on IR with the hamstring and cannot be activated for this slot, so Williams holds WR2 outright on merit rather than by default. Big-play profile fits the underdog mandate."
+    },
+    {
+      "slot": "TE",
+      "player_id": "8131",
+      "player": "Isaiah Likely",
+      "reason": "The Giants' No. 1 tight end with no injury designation. The 4.0 in week 12 is mid-tier TE noise, not a role loss - this is the same player who posted 26.7 in week 10. The alternative, Oronde Gadsden, is tied to a Chargers passing game that may be run by a backup quarterback and that has produced 0.0 for us; Likely has the higher median and a comparable ceiling."
+    },
+    {
+      "slot": "FLEX",
+      "player_id": "12519",
+      "player": "Luther Burden III",
+      "reason": "Chicago's No. 1 receiver (depth chart 1) with no injury designation, coming off 7.5 - our third-best starter score last week - and the correct side of last week's coin flip. As a heavy underdog I want the player with a real target share and 100-yard upside over Brian Thomas Jr., who is now listed fourth on the Jacksonville depth chart and needs a long touchdown to matter (1.7 last week). The high-variance alternative here is Keaton Mitchell (9511), whose role just improved - see the bench note - and he is the swap if Burden pops up on the Friday injury report."
+    },
+    {
+      "slot": "K",
+      "player_id": "8259",
+      "player": "Cameron Dicker",
+      "reason": "Top-five scorer at the position all year and he has repeatedly outscored our entire backfield. The one caveat is that his offense may be quarterbacked by a backup: a stalling offense that still reaches the fringe of field-goal range is actually fine for a kicker, but if Herbert is ruled out AND the Brandon McManus claim below lands, McManus (Rams offense, highest-scoring environment available to us) is the optional upgrade. Default, zero-intervention answer: start Dicker."
+    },
+    {
+      "slot": "DEF",
+      "player_id": "CLE",
+      "player": "Cleveland Browns",
+      "reason": "Legal and startable - Cleveland's bye was week 11. This slot is deliberately filled with a rostered, non-bye defense so the lineup is valid with no manual fix, the same design that worked last week (7.0). OPTIONAL UPGRADE ONLY: if the Green Bay claim below lands, start Green Bay instead - the Packers draw New Orleans, which is the best defensive matchup on this wire. If the claim fails, Cleveland plays and nothing breaks. Never start Tampa Bay over Cleveland."
+    }
+  ],
+  "bench": [
+    {
+      "player": "Keaton Mitchell",
+      "player_id": "9511",
+      "reason": "His role genuinely improved this week - Harbaugh said Kimani Vidal will miss at least two weeks, which makes Mitchell the Chargers' No. 2 back behind Omarion Hampton rather than the third body. That is real big-play FLEX equity. He stays on the bench only because Burden has the steadier target share and because the Chargers' offense may be run by a backup QB, but he is the first man up if Jacobs is downgraded, and he is a legitimate ceiling play if you want maximum variance against a strong opponent. Carrying a Questionable tag - verify practice participation."
+    },
+    {
+      "player": "Samaje Perine",
+      "player_id": "4147",
+      "reason": "Cincinnati's No. 2 back with passing-down work; 6.4 last week off the bench in a full-PPR-adjacent format. He is the insurance body if both Jacobs and Mitchell are compromised. Do not drop him this week - he is our only remaining healthy RB depth."
+    },
+    {
+      "player": "Brian Thomas Jr.",
+      "player_id": "11631",
+      "reason": "Now listed fourth on the Jacksonville depth chart, which makes his scoring entirely touchdown-dependent (1.7 last week). Keeping him over a wire dart because a deep ball is still a deep ball, but he is behind Burden and Mitchell in the FLEX pecking order."
+    },
+    {
+      "player": "Oronde Gadsden",
+      "player_id": "12493",
+      "reason": "TE2 insurance behind Likely and nothing more; 0.0 last week with the Chargers' offense in backup-QB chaos. Only enters the lineup if Likely is a surprise scratch."
+    },
+    {
+      "player": "Lamar Jackson",
+      "player_id": "4881",
+      "reason": "IR-DESIGNATION NOTE per roster rules: if Sleeper is showing an open IR slot, park him there and waiver claim #1 needs no corresponding drop. The roster shape listed in the league settings (QB/RB/RB/WR/WR/TE/FLEX/K/DEF plus seven bench) implies there is no IR slot, in which case he is occupying a live bench spot while being unable to score - he is on IR AND Baltimore is on bye in week 13, the final week of our season. That arithmetic is why he is the named drop on claim #1."
+    },
+    {
+      "player": "A.J. Brown",
+      "player_id": "5859",
+      "reason": "IR-DESIGNATION NOTE: same rule - if an IR slot is open, park him there instead of dropping and make claim #3 with no drop. Otherwise he is dead weight: on IR with the hamstring, not practicing, and he cannot be activated in time to start for us in the only week we have left."
+    },
+    {
+      "player": "Tampa Bay Buccaneers",
+      "player_id": "TB",
+      "reason": "Second defense and the weaker of our two streams; named as the drop on the Green Bay claim. If that claim fails and no better defense clears in open free agency, Tampa Bay is harmless depth but should never start over Cleveland."
+    }
+  ],
+  "waivers": [
+    {
+      "priority": 1,
+      "add_player_id": "4943",
+      "add": "Sam Darnold",
+      "drop_player_id": "4881",
+      "drop": "Lamar Jackson",
+      "faab_bid": null,
+      "reason": "This is the claim that failed to get made last week and cost us a 0.0 at quarterback. Herbert is still in concussion protocol with Week 13 availability openly uncertain, and there is no second quarterback on this roster who can legally play - Lamar Jackson is on IR and Baltimore is on bye in week 13, so he cannot score us a single point under any circumstance. Darnold is Seattle's starting quarterback (depth chart 1, no designation, bye already past) and the best standalone floor-plus-ceiling arm on this wire; he is not just insurance, he may well be the better start even if Herbert is cleared on a Friday. On burning waiver priority #2: with one game left in our season, priority has zero residual value - there is no future week to save it for - so the only question is whether this is the highest-leverage use of it, and preventing a repeat zero in a starting slot is unambiguously the biggest swing on the board. IF AN IR SLOT IS AVAILABLE: park Jackson there and make this add with no drop. IF DARNOLD IS GONE: Joe Milton (11557), then Shedeur Sanders (12524), then Baker Mayfield (4892). Avoid Spencer Rattler (11562) - he draws the Green Bay defense we are trying to stream - and avoid Anthony Richardson (9229), whose team is on bye in week 13."
+    },
+    {
+      "priority": 2,
+      "add_player_id": "GB",
+      "add": "Green Bay Packers",
+      "drop_player_id": "TB",
+      "drop": "Tampa Bay Buccaneers",
+      "faab_bid": null,
+      "reason": "Matchup stream, consistent with the standing philosophy of rotating DEF weekly. Green Bay travels to New Orleans in week 13 - a confirmed matchup from this week's injury reporting - which is the softest offensive environment available to us, with the Saints' passing game built around Spencer Rattler. Green Bay's bye was week 11, so they are live. We are dropping Tampa Bay rather than Cleveland on purpose: even a failed claim leaves a legal, non-bye defense in the starting lineup, so the lineup above never depends on this processing. Expect this to run after claim #1 resets us to the back of the order; if it fails, add Green Bay or Detroit (DET, the most-added defense on this wire at +210k) in open free agency the instant waivers clear, same drop."
+    },
+    {
+      "priority": 3,
+      "add_player_id": "1433",
+      "add": "Brandon McManus",
+      "drop_player_id": "5859",
+      "drop": "A.J. Brown",
+      "faab_bid": null,
+      "reason": "Low-cost contingency, not worth a real priority burn - treat it as a free-agency pickup after waivers clear and skip it if either claim above is still pending. McManus is the most-added kicker on the wire (+545k) and he kicks for the Rams, the best scoring environment we can access; Dicker kicks for a 1-10 Chargers team that may start a backup quarterback against Tampa Bay. This is a hedge, not a demotion: if Herbert clears protocol, start Dicker; if Herbert is out and McManus is on the roster, McManus is the start. A.J. Brown is the drop because he is on IR, has not practiced, and physically cannot be started in the only week we have left. IF AN IR SLOT IS AVAILABLE, park Brown there and make this add against an empty bench spot instead. Fallback kickers in order: Drew Stevens (13968), Trey Smack (13545)."
+    }
+  ],
+  "trades": [],
+  "watchlist": [
+    {
+      "player": "Justin Herbert (my roster)",
+      "note": "Concussion protocol, still not cleared as of Monday per Harbaugh. The tell is full, unrestricted practice participation by Friday and absence from the Sunday inactives list. This one data point decides our QB slot and meaningfully moves Cameron Dicker's and Oronde Gadsden's projections too."
+    },
+    {
+      "player": "Josh Jacobs (my roster)",
+      "note": "Expected to return at New Orleans per Rapoport after surgery on a fractured right ring finger, but LaFleur called the padded practice the true test. Confirm Wednesday/Thursday participation. If he is downgraded late Saturday, Keaton Mitchell slides into the vacated RB slot - do not leave an inactive in a starting spot."
+    },
+    {
+      "player": "Bam Knight (ARI)",
+      "note": "Expected to miss week 13, which is what restores Allgeier to near-bellcow volume. A surprise activation on the Friday report cuts Allgeier's projection by roughly a third but would not change the start."
+    },
+    {
+      "player": "Kimani Vidal (LAC)",
+      "note": "Ruled out at least two weeks, which promotes Keaton Mitchell to Chargers RB2 behind Omarion Hampton. If Hampton shows up on the injury report at any point this week, Mitchell immediately becomes our highest-ceiling FLEX and should replace Burden."
+    },
+    {
+      "player": "Jerlichman411 (2-10)",
+      "note": "The only other team whose result matters to us. We finish 12th only if we lose AND they win - their 1183 points-for is 183 ahead of ours, an unreachable tiebreaker gap in one game. Both goals therefore collapse into the same action: win this matchup. No reason to play for floor anywhere in this lineup."
+    },
+    {
+      "player": "Luther Burden III / Brian Thomas Jr. (my roster)",
+      "note": "Offseason-relevant beyond this week: Burden's week 13 target share is the evidence for whether he is a genuine WR1 in Chicago, and whether Thomas Jr. climbs back up the Jacksonville depth chart determines whether he is worth a roster spot at all next season."
+    }
+  ],
+  "confidence_notes": "Least certain, in order. (1) Justin Herbert. He had not cleared concussion protocol as of Monday and the Chargers' own reporting treats his week 13 status as open; I am starting him only because league rules forbid listing a player we do not yet roster in a lineup slot, and he is Questionable rather than Out. If he is ruled out and the Darnold claim did not land, we are starting a quarterback who will score 0.0 for the third time - that is the single largest risk in this packet and the reason claim #1 gets our waiver priority. (2) Josh Jacobs' return is reported as expected, not confirmed; he is still formally Questionable and the padded-practice test had not happened at the time of this writing. If he returns in a limited timeshare rather than a lead role, our RB1 projection is roughly halved and Mitchell's promotion to Chargers RB2 becomes the better lottery ticket. (3) The Green Bay defense recommendation rests on the Packers-at-Saints matchup rather than a defensive snap-level breakdown I personally verified; Detroit is the heavier market signal (+210k adds) and is an acceptable substitute if you prefer following the wire. Either way Cleveland is already in the lineup, so nothing breaks. (4) Burden over Mitchell at FLEX is close to a coin flip again and I resolved it on target share; as a clear underdog against Josh Allen and Jahmyr Gibbs, flipping to Mitchell for pure variance is a defensible owner override, not an error. (5) No trades are proposed and none are legal - the deadline passed in week 10. (6) The Dicker-to-McManus kicker swap is explicitly conditional on Herbert's status and is the lowest-stakes call here; if you only have bandwidth for one thing this week, make it the Sunday-morning quarterback check."
+}
